@@ -4,11 +4,15 @@
 
 1. Install cmake. `brew install cmake`
 2. Install Qt -
-  * On macOS 10.6, install Qt 4.x (version 4.8.7_2) using brew. `brew install qt`
+
+  * On macOS 10.6,
+    * Download Qt 4.8.7 from https://download.qt.io/official_releases/qt/4.8/4.8.7/qt-opensource-mac-4.8.7.dmg and install from it.
+
   * On macOS 10.7 and later platforms, 
     * Download Qt 5.2.1 from https://download.qt.io/archive/qt/5.2/5.2.1/qt-opensource-mac-x64-clang-5.2.1.dmg
     * Install Qt from the above downloaded dmg. Make sure you set the install location to `/Developer/Qt5.2.1`
     * Export PATH. `export PATH=/Developer/Qt5.2.1/5.2.1/clang_64/bin:$PATH`
+
 3. Download MacOS SDKs from [here](https://github.com/AaronWallace/MacOSX_SDKs) and copy them under `/Developer/SDKs`
 
 **Build Instructions**
